@@ -246,3 +246,5 @@
 {"runAt":"2026-12-04T03:14:38.754Z","app":"vacanza","label":"Spot","result":"PASS","performance":79,"accessibility":88,"best-practices":92,"seo":90}
 {"runAt":"2026-12-05T10:40:21.752Z","app":"cinetracker","label":"CineTracker","result":"PASS","performance":74,"accessibility":90,"best-practices":96,"seo":91}
 {"runAt":"2026-12-05T10:40:21.752Z","app":"vacanza","label":"Spot","result":"PASS","performance":83,"accessibility":88,"best-practices":92,"seo":90}
+{"runAt":"2026-12-06T10:22:43.176Z","app":"cinetracker","label":"CineTracker","result":"PASS","performance":78,"accessibility":90,"best-practices":96,"seo":91}
+{"runAt":"2026-12-06T10:22:43.176Z","app":"vacanza","label":"Spot","result":"PASS","performance":79,"accessibility":88,"best-practices":92,"seo":90}
