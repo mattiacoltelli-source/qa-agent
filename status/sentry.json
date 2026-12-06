@@ -1,7 +1,7 @@
 {
   "agent": "sentry",
   "label": "Errori (Sentry)",
-  "updatedAt": "2026-12-05T10:41:47.957Z",
+  "updatedAt": "2026-12-06T10:23:56.356Z",
   "apps": {
     "cinetracker": {
       "result": "PASS",
@@ -11,8 +11,8 @@
         "eventi": 0
       },
       "problems": [],
-      "runAt": "2026-12-05T10:41:47.957Z",
-      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/47509821881"
+      "runAt": "2026-12-06T10:23:56.356Z",
+      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/47637215218"
     },
     "spot": {
       "result": "PASS",
@@ -22,8 +22,8 @@
         "eventi": 0
       },
       "problems": [],
-      "runAt": "2026-12-05T10:41:47.957Z",
-      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/47509821881"
+      "runAt": "2026-12-06T10:23:56.356Z",
+      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/47637215218"
     },
     "prova": {
       "result": "PASS",
@@ -33,8 +33,8 @@
         "eventi": 0
       },
       "problems": [],
-      "runAt": "2026-12-05T10:41:47.957Z",
-      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/47509821881"
+      "runAt": "2026-12-06T10:23:56.356Z",
+      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/47637215218"
     },
     "control-center": {
       "result": "PASS",
@@ -44,8 +44,8 @@
         "eventi": 0
       },
       "problems": [],
-      "runAt": "2026-12-05T10:41:47.957Z",
-      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/47509821881"
+      "runAt": "2026-12-06T10:23:56.356Z",
+      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/47637215218"
     }
   }
 }
