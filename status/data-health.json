@@ -1,7 +1,7 @@
 {
   "agent": "data-health",
   "label": "Data Health Agent",
-  "updatedAt": "2026-12-10T16:54:01.894Z",
+  "updatedAt": "2026-12-11T18:05:51.431Z",
   "apps": {
     "cinetracker": {
       "result": "PASS",
@@ -10,16 +10,16 @@
         "entries": 408
       },
       "problems": [],
-      "runAt": "2026-12-10T16:54:01.894Z",
-      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/48596513242"
+      "runAt": "2026-12-11T18:05:51.431Z",
+      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/48842153935"
     },
     "spot": {
       "result": "PASS",
       "summary": "Online · 0 anomalie",
       "metrics": {},
       "problems": [],
-      "runAt": "2026-12-10T16:54:01.894Z",
-      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/48596513242"
+      "runAt": "2026-12-11T18:05:51.431Z",
+      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/48842153935"
     }
   }
 }
