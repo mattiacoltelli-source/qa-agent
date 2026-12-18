@@ -1,7 +1,7 @@
 {
   "agent": "security",
   "label": "Security Agent",
-  "updatedAt": "2026-12-17T08:29:54.892Z",
+  "updatedAt": "2026-12-18T08:14:03.006Z",
   "apps": {
     "qa-agent": {
       "result": "PASS",
@@ -14,8 +14,8 @@
         "total": 0
       },
       "problems": [],
-      "runAt": "2026-12-17T08:29:54.892Z",
-      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/50008815777"
+      "runAt": "2026-12-18T08:14:03.006Z",
+      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/50252961869"
     }
   }
 }
