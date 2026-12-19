@@ -1,7 +1,7 @@
 {
   "agent": "qa",
   "label": "QA Agent",
-  "updatedAt": "2026-12-18T08:01:52.606Z",
+  "updatedAt": "2026-12-19T07:46:09.796Z",
   "apps": {
     "cinetracker": {
       "result": "PASS",
@@ -13,8 +13,8 @@
         "skipped": 28
       },
       "problems": [],
-      "runAt": "2026-12-18T08:01:52.606Z",
-      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/50252961869"
+      "runAt": "2026-12-19T07:46:09.796Z",
+      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/50461413465"
     },
     "spot": {
       "result": "PASS",
@@ -26,8 +26,8 @@
         "skipped": 0
       },
       "problems": [],
-      "runAt": "2026-12-18T08:01:52.606Z",
-      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/50252961869"
+      "runAt": "2026-12-19T07:46:09.796Z",
+      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/50461413465"
     },
     "prova": {
       "result": "PASS",
@@ -39,8 +39,8 @@
         "skipped": 0
       },
       "problems": [],
-      "runAt": "2026-12-18T08:01:52.606Z",
-      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/50252961869"
+      "runAt": "2026-12-19T07:46:09.796Z",
+      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/50461413465"
     },
     "voicebrief": {
       "result": "PASS",
@@ -52,8 +52,8 @@
         "skipped": 0
       },
       "problems": [],
-      "runAt": "2026-12-18T08:01:52.606Z",
-      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/50252961869"
+      "runAt": "2026-12-19T07:46:09.796Z",
+      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/50461413465"
     }
   }
 }
