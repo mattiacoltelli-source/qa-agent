@@ -1,7 +1,7 @@
 {
   "agent": "api-doctor",
   "label": "API Doctor Agent",
-  "updatedAt": "2026-12-23T09:09:59.432Z",
+  "updatedAt": "2026-12-24T08:51:09.116Z",
   "apps": {
     "cinetracker": {
       "result": "PASS",
@@ -11,8 +11,8 @@
         "failed": 0
       },
       "problems": [],
-      "runAt": "2026-12-23T09:09:59.432Z",
-      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/51289015259"
+      "runAt": "2026-12-24T08:51:09.116Z",
+      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/51547855868"
     },
     "spot": {
       "result": "PASS",
@@ -22,8 +22,8 @@
         "failed": 0
       },
       "problems": [],
-      "runAt": "2026-12-23T09:09:59.432Z",
-      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/51289015259"
+      "runAt": "2026-12-24T08:51:09.116Z",
+      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/51547855868"
     },
     "prova": {
       "result": "PASS",
@@ -38,8 +38,8 @@
           "message": "News (GDELT, NVDA): INFRA_ERROR (HTTP 429) — HTTP 429 [best effort: non incide sullo stato]"
         }
       ],
-      "runAt": "2026-12-23T09:09:59.432Z",
-      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/51289015259"
+      "runAt": "2026-12-24T08:51:09.116Z",
+      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/51547855868"
     },
     "voicebrief": {
       "result": "PASS",
@@ -49,8 +49,8 @@
         "failed": 0
       },
       "problems": [],
-      "runAt": "2026-12-23T09:09:59.432Z",
-      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/51289015259"
+      "runAt": "2026-12-24T08:51:09.116Z",
+      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/51547855868"
     }
   }
 }
