@@ -1,21 +1,26 @@
 {
   "agent": "security",
   "label": "Security Agent",
-  "updatedAt": "2026-12-30T09:24:21.964Z",
+  "updatedAt": "2026-12-31T09:28:20.250Z",
   "apps": {
     "qa-agent": {
-      "result": "PASS",
-      "summary": "0 vulnerabilità (0 critical, 0 high)",
+      "result": "FAIL",
+      "summary": "1 vulnerabilità (0 critical, 1 high)",
       "metrics": {
         "critical": 0,
-        "high": 0,
+        "high": 1,
         "moderate": 0,
         "low": 0,
-        "total": 0
+        "total": 1
       },
-      "problems": [],
-      "runAt": "2026-12-30T09:24:21.964Z",
-      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/52718836681"
+      "problems": [
+        {
+          "severity": "HIGH",
+          "message": "0 critical, 1 high nelle dipendenze npm"
+        }
+      ],
+      "runAt": "2026-12-31T09:28:20.250Z",
+      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/52937924713"
     }
   }
 }
