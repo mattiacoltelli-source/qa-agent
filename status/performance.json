@@ -1,20 +1,20 @@
 {
   "agent": "performance",
   "label": "Performance Agent",
-  "updatedAt": "2026-12-30T09:23:13.116Z",
+  "updatedAt": "2026-12-31T09:26:46.848Z",
   "apps": {
     "cinetracker": {
       "result": "PASS",
-      "summary": "Perf 70 · A11y 90",
+      "summary": "Perf 73 · A11y 90",
       "metrics": {
-        "performance": 70,
+        "performance": 73,
         "accessibility": 90,
         "best-practices": 96,
         "seo": 91
       },
       "problems": [],
-      "runAt": "2026-12-30T09:23:13.116Z",
-      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/52718836681"
+      "runAt": "2026-12-31T09:26:46.848Z",
+      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/52937924713"
     },
     "spot": {
       "result": "PASS",
@@ -26,8 +26,8 @@
         "seo": 90
       },
       "problems": [],
-      "runAt": "2026-12-30T09:23:13.116Z",
-      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/52718836681"
+      "runAt": "2026-12-31T09:26:46.848Z",
+      "runUrl": "https://github.com/mattiacoltelli-source/qa-agent/actions/runs/52937924713"
     }
   }
 }
